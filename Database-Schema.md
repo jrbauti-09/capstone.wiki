@@ -82,4 +82,6 @@ Welcome to the capstone wiki!
 * `user_id` references `users` table
 * `recipe_id` references `recipes` table
 
-*** 
+***
+![Untitled (6)](https://user-images.githubusercontent.com/97649189/172268321-674a6053-b293-4026-b004-b3a87b559af1.png)
+ 
