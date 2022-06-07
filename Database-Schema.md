@@ -23,6 +23,7 @@ Welcome to the capstone wiki!
 | id            | integer       | PK, not null |
 | name          | string        |   not null |
 | description   | string(255)   |   not null |
+| instructions  | Text          |   not null |
 | user_id       | integer       |   not null |
 | created_at    | datetime      |not null          |
 | updated_at    | datetime      |not null          |
