@@ -69,7 +69,7 @@ Welcome to the capstone wiki!
 
 ***
 
-## `Photos table`
+## `Images table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
