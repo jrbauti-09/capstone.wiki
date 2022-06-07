@@ -33,3 +33,57 @@
 
 ***
 
+# Recipes
+
+### Create
+
+- As a logged in user, I want to be able to create a recipe.
+ - I would like a button/label that indicates where I can add a recipe. 
+ - I want to be taken to a form where I can add the name, instruction and ingredients of the recipe.
+ - When I enter invalid information or forget to input info I want to be notified.
+
+### Read
+- As a logged in user, I want to be able to view all the recipes including what I created.
+- As a logged in user, I want to have a tab where I can view the recipes that I posted.
+
+### Edit
+- As a logged in user, I want to be able to have the option to edit my recipes.
+- As a logged in user, I want to be able to edit the recipes I've created.
+
+### Delete
+- As a logged in user, I want to be able to delete the recipes I've created.
+- As a logged in user, I cannot delete other user's recipes.
+
+# Reviews
+
+### Create
+- As a logged in user, I want to be able to create a review for a recipe.
+- As a logged in user, I want to have a form below the recipe for me to add a review to that recipe.
+- As a logged in user, I want to be notified if I submitted an invalid review.
+
+### Read
+- As a logged in user, I want to be able to see the reviews I posted as well as other user's reviews.
+- I want to see the reviews associated with the recipe in the recipe page.
+- As a logged in user, I want to see the reviews and ratings for a recipe.
+
+### Updated
+- As a logged in user, I want the option to be able to edit my submitted review.
+
+### Delete
+- As a logged in user, I want the option to delete a review. 
+ - A button beside the review to enable deleting.
+
+# Ingredients
+- As a logged in user, I want to add ingredients to the recipes that I created.
+ - I want to be able to update or delete my ingredients when I want to change my initial ingredients.
+ - I want to be able to see the ingredient list I added to each recipe and the recipes of other users.
+
+# Images
+- As a logged in user, I want to add an image to my recipe. 
+ - I also want an option to update the image of my recipe.
+
+# Search/Categories
+- As a logged in user, I want to be able to read recipes based on my search query.
+  - I also want the option to filter the recipes based on their category.
+  - I want to be notified if the search query results in no recipes so I know there are no existing recipes.
+
