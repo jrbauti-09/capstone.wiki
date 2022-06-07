@@ -74,9 +74,14 @@
  - A button beside the review to enable deleting.
 
 # Ingredients
+### Create
 - As a logged in user, I want to add ingredients to the recipes that I created.
+### Update
  - I want to be able to update or delete my ingredients when I want to change my initial ingredients.
+### Read
  - I want to be able to see the ingredient list I added to each recipe and the recipes of other users.
+### Delete
+ - I want to be able to delete a recipe that I created but not other user's recipes.
 
 # Images
 - As a logged in user, I want to add an image to my recipe. 
