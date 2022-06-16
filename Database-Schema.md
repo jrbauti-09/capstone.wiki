@@ -76,6 +76,7 @@ Welcome to the capstone wiki!
 * `thought_id` references `thoughts` table
 
 ***
-![Untitled (7)](https://user-images.githubusercontent.com/97649189/173985970-919b545b-b4ed-49fc-ae24-a71bceaae1e5.png)
+
+![Untitled (8)](https://user-images.githubusercontent.com/97649189/173986204-4d8e1b65-bfe1-489a-9714-ac5bf02afe84.png)
 
  
