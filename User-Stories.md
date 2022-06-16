@@ -58,7 +58,7 @@
 
 ### Create
 - As a logged in user, I want to be able to create a review for a thought.
-- As a logged in user, I want to have a form below the recipe for me to add a review to that thought.
+- As a logged in user, I want to have a form below the thought for me to add a review to that thought.
 - As a logged in user, I want to be notified if I submitted an invalid review.
 
 ### Read
@@ -75,7 +75,7 @@
 
 # Ingredients
 ### Create
-- As a logged in user, I want to add ingredients to the recipes that I created.
+- As a logged in user, I want to add ingredients to the thoughts that I created.
 ### Update
  - I want to be able to update or delete my ingredients when I want to change my initial ingredients.
 ### Read
@@ -88,7 +88,7 @@
  - I also want an option to update the image of my thought.
 
 # Search/Categories
-- As a logged in user, I want to be able to read recipes based on my search query.
-  - I also want the option to filter the recipes based on their category.
-  - I want to be notified if the search query results in no recipes so I know there are no existing recipes.
+- As a logged in user, I want to be able to read thoughts based on my search query.
+  - I also want the option to filter the thoughts based on their category.
+  - I want to be notified if the search query results in no thoughts so I know there are no existing thoughts.
 
