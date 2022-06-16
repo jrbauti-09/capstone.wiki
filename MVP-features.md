@@ -8,11 +8,11 @@ placeholder
 
 ***
 
-## 2. Recipes (Full CRUD)
-- Logged in users can create a recipe.
-- Logged in users can update a recipe.
-- Logged in users can read the recipes.
-- Logged in users can delete their recipes.
+## 2. Thoughts (Full CRUD)
+- Logged in users can create a thought.
+- Logged in users can update a thought.
+- Logged in users can read the thoughts.
+- Logged in users can delete their thought.
 
 ## 3. Reviews (Full CRUD)
 - Logged in users can create a review for a recipe.
@@ -31,3 +31,6 @@ placeholder
 ## 6. Search/Categories
 - Logged in users can search for recipes.
 - Logged in users can filter recipes by category.
+
+## 7. Search Recipe Books
+- Logged in users can query through Google Books API to search recipe books.
