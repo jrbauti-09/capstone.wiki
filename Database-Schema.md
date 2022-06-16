@@ -17,13 +17,14 @@ Welcome to the capstone wiki!
 
 ***
 
-## `Recipes table`
+## `Thoughts table`
 | column names  | data type     | details|
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | name          | string        |   not null |
 | description   | string(255)   |   not null |
 | instructions  | Text          |   not null |
+| category      | string        |   not null |
 | user_id       | integer       |   not null |
 | created_at    | datetime      |not null          |
 | updated_at    | datetime      |not null          |
@@ -39,23 +40,14 @@ Welcome to the capstone wiki!
 | rating        | integer       | not null  |
 | review        | string        | not null  |
 | user_id       | integer       | not null, foreign key  |
-| recipe_id     | integer       | not null, foreign key  |
+| thought_id     | integer       | not null, foreign key  |
 | created_at    | datetime      |not null          |
 | updated_at    | datetime      |not null          |
 
 * `user_id` references `Users` table
-* `recipe_id` references `Recipe` table
+* `thought_id` references `Thought` table
 
 ***
-
-## `Categories table`
-| column names  | data type     | details|
-| ------------- |:-------------:| -----:|
-| id            | integer       | PK, not null |
-| name          | string(50)    | not null, unique |
-| recipe_id     | integer       | not null, foreign key |
-
-* `recipe_id` references `Recipe` table
 
 ***
 
@@ -64,9 +56,9 @@ Welcome to the capstone wiki!
 | ------------- |:-------------:| -----:|
 | id            | integer       | PK, not null |
 | name          | string(50)    | not null,   |
-| recipe_id     | integer       | not null, foreign key  |
+| thought_id     | integer       | not null, foreign key  |
 
-* `recipe_id` references `recipes` table
+* `thought_id` references `recipes` table
 
 ***
 
@@ -76,12 +68,12 @@ Welcome to the capstone wiki!
 | id            | integer       | PK, not null |
 | name          | string(50)    | not null,   |
 | user_id       | integer       | not null, foreign key  |
-| recipe_id     | integer       | not null, foreign key  |
+| thought_id     | integer       | not null, foreign key  |
 | created_at    | datetime      | not null    |
 | updated_at    | datetime      | not null    |
 
 * `user_id` references `users` table
-* `recipe_id` references `recipes` table
+* `thought_id` references `thoughts` table
 
 ***
 ![Untitled (7)](https://user-images.githubusercontent.com/97649189/173985970-919b545b-b4ed-49fc-ae24-a71bceaae1e5.png)
