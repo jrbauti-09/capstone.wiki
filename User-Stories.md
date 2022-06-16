@@ -33,38 +33,38 @@
 
 ***
 
-# Recipes
+# Thoughts
 
 ### Create
 
-- As a logged in user, I want to be able to create a recipe.
- - I would like a button/label that indicates where I can add a recipe. 
- - I want to be taken to a form where I can add the name, instruction and ingredients of the recipe.
+- As a logged in user, I want to be able to create a thought.
+ - I would like a button/label that indicates where I can add a thought. 
+ - I want to be taken to a form where I can add the name, instruction and ingredients of the thought.
  - When I enter invalid information or forget to input info I want to be notified.
 
 ### Read
-- As a logged in user, I want to be able to view all the recipes including what I created.
-- As a logged in user, I want to have a tab where I can view the recipes that I posted.
+- As a logged in user, I want to be able to view all the thoughts including what I created.
+- As a logged in user, I want to have a tab where I can view the thoughts that I posted.
 
 ### Edit
-- As a logged in user, I want to be able to have the option to edit my recipes.
-- As a logged in user, I want to be able to edit the recipes I've created.
+- As a logged in user, I want to be able to have the option to edit my thoughts.
+- As a logged in user, I want to be able to edit the thoughtsI've created.
 
 ### Delete
-- As a logged in user, I want to be able to delete the recipes I've created.
-- As a logged in user, I cannot delete other user's recipes.
+- As a logged in user, I want to be able to delete the thoughts I've created.
+- As a logged in user, I cannot delete other user's thoughts.
 
 # Reviews
 
 ### Create
-- As a logged in user, I want to be able to create a review for a recipe.
-- As a logged in user, I want to have a form below the recipe for me to add a review to that recipe.
+- As a logged in user, I want to be able to create a review for a thought.
+- As a logged in user, I want to have a form below the recipe for me to add a review to that thought.
 - As a logged in user, I want to be notified if I submitted an invalid review.
 
 ### Read
 - As a logged in user, I want to be able to see the reviews I posted as well as other user's reviews.
-- I want to see the reviews associated with the recipe in the recipe page.
-- As a logged in user, I want to see the reviews and ratings for a recipe.
+- I want to see the reviews associated with the thought in the thought detail page.
+- As a logged in user, I want to see the reviews and ratings for a thought.
 
 ### Updated
 - As a logged in user, I want the option to be able to edit my submitted review.
@@ -79,13 +79,13 @@
 ### Update
  - I want to be able to update or delete my ingredients when I want to change my initial ingredients.
 ### Read
- - I want to be able to see the ingredient list I added to each recipe and the recipes of other users.
+ - I want to be able to see the ingredient list I added to each thought and the thoughts of other users.
 ### Delete
- - I want to be able to delete a recipe that I created but not other user's recipes.
+ - I want to be able to delete a thought that I created but not other user's thought.
 
 # Images
-- As a logged in user, I want to add an image to my recipe. 
- - I also want an option to update the image of my recipe.
+- As a logged in user, I want to add an image to my thought. 
+ - I also want an option to update the image of my thought.
 
 # Search/Categories
 - As a logged in user, I want to be able to read recipes based on my search query.
